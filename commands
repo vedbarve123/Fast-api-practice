@@ -6,3 +6,6 @@ get items from list:
 curl -X GET http://127.0.0.1:8000/items/1
 get a list of items from[0:number]
 curl -X GET 'http://127.0.0.1:8000/items?limit=3'
+
+Activate venv:
+.\.venv\Scripts\Activate.ps1

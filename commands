@@ -9,3 +9,12 @@ curl -X GET 'http://127.0.0.1:8000/items?limit=3'
 
 Activate venv:
 .\.venv\Scripts\Activate.ps1
+(to do list)
+initiation:
+python -m uvicorn main:app --reload
+add items in list:
+curl -X POST -H "Content-Type: application/json" -d '{"text":"apple"}' 'http://127.0.0.1:8000/items'
+get items from list:
+curl -X GET http://127.0.0.1:8000/items/1
+get a list of items from[0:number]
+curl -X GET 'http://127.0.0.1:8000/items?limit=3'
